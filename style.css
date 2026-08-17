@@ -1,0 +1,49 @@
+body {
+  font-family: Times;
+  text-align: center;
+  background: #ffffff;
+  color: #000000;
+}
+
+.formTarea button {
+  padding: 6px 10px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.listaTareas {
+  list-style: none;
+  padding: 0;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.listaTareas li {
+  background: #f0f0f0;
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #000000;
+}
+
+.listaTareas li span {
+  flex: 1;
+  text-align: left;
+  color: #000000;
+}
+
+.completada span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.mensajeError {
+  color: #2e7d32;
+  font-weight: bold;
+}
